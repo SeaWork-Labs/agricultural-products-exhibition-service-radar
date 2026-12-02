@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农产品展销服务招投标商机雷达"
+display_name_en: "Agricultural Products Exhibition Service Radar"
+short_description: "查农产品展销活动承办、展销中心运营与特装搭建商机"
+description: "面向会展承办、活动执行与农产品营销服务企业发现农产品展销服务采购线索；覆盖展销会与博览会及交易会承办执行、丰收节与产销对接及消费帮扶展销活动、展销中心与展示馆运营、特装搭建与展位制作、直播电商促销与品牌推介推广；默认查全国近30个自然日第1页，排除农产品实物采购与供货配送、场馆土建装修工程、广告物料印刷单采、电商平台开发建设，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-products-exhibition-service-radar 查询农产品展销服务商机，并保留活动形式与规模、业务形态、服务清单边界、费用构成与计价口径、场馆档期及搭建资质条件的核验状态。"
+examples_zh:
+  - "查全国近30天农产品展销会和丰收节活动承办服务项目，先看第1页。"
+  - "查山东、河南、陕西的农产品展销中心运营和展位特装搭建采购线索。"
+  - "分析近6个月农产品展销服务采购，说明活动形式、规模、服务清单和费用构成。"
+examples_en:
+  - "Find nationwide agricultural product exhibition and harvest festival service projects from the past 30 days, starting with page one."
+  - "Find agricultural product exhibition centre operation and custom booth construction procurement in Shandong, Henan and Shaanxi."
+  - "Analyze six months of agricultural product exhibition service procurement, stating event format, scale, service scope and cost composition."
+interface:
+  display_name: "农产品展销服务招投标商机雷达"
+  short_description: "查农产品展销活动承办、展销中心运营与特装搭建商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-products-exhibition-service-radar 查询农产品展销服务商机。"
